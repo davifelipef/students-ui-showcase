@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Votação — Melhor UI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>Escolha a melhor UI</h1>
+
+            <p>
+                Analise as interfaces desenvolvidas pelos alunos e escolha
+                aquela que você considera melhor.
+                <br>
+                <strong>Votação anônima.</strong>
+            </p>
+        </header>
+
+        <section class="design-grid" aria-label="Projetos">
+
+            <article class="design-card" data-design="1">
+                <button class="design-button" type="button">
+                    <img
+                        src="assets/01.png"
+                        alt="Design 1"
+                    >
+
+                    <span class="design-number">
+                        Design 1
+                    </span>
+                </button>
+            </article>
+
+            <article class="design-card" data-design="2">
+                <button class="design-button" type="button">
+                    <img
+                        src="assets/02.png"
+                        alt="Design 2"
+                    >
+
+                    <span class="design-number">
+                        Design 2
+                    </span>
+                </button>
+            </article>
+
+            <article class="design-card" data-design="3">
+                <button class="design-button" type="button">
+                    <img
+                        src="assets/03.png"
+                        alt="Design 3"
+                    >
+
+                    <span class="design-number">
+                        Design 3
+                    </span>
+                </button>
+            </article>
+
+            <article class="design-card" data-design="4">
+                <button class="design-button" type="button">
+                    <img
+                        src="assets/04.png"
+                        alt="Design 4"
+                    >
+
+                    <span class="design-number">
+                        Design 4
+                    </span>
+                </button>
+            </article>
+
+            <article class="design-card" data-design="5">
+                <button class="design-button" type="button">
+                    <img
+                        src="assets/05.png"
+                        alt="Design 5"
+                    >
+
+                    <span class="design-number">
+                        Design 5
+                    </span>
+                </button>
+            </article>
+
+            <article class="design-card" data-design="6">
+                <button class="design-button" type="button">
+                    <img
+                        src="assets/06.png"
+                        alt="Design 6"
+                    >
+
+                    <span class="design-number">
+                        Design 6
+                    </span>
+                </button>
+            </article>
+
+            <article class="design-card" data-design="7">
+                <button class="design-button" type="button">
+                    <img
+                        src="assets/07.png"
+                        alt="Design 7"
+                    >
+
+                    <span class="design-number">
+                        Design 7
+                    </span>
+                </button>
+            </article>
+
+        </section>
+
+        <div class="carousel-indicators" aria-label="Posição no carrossel">
+            <button class="indicator active" type="button" aria-label="Design 1"></button>
+            <button class="indicator" type="button" aria-label="Design 2"></button>
+            <button class="indicator" type="button" aria-label="Design 3"></button>
+            <button class="indicator" type="button" aria-label="Design 4"></button>
+            <button class="indicator" type="button" aria-label="Design 5"></button>
+            <button class="indicator" type="button" aria-label="Design 6"></button>
+            <button class="indicator" type="button" aria-label="Design 7"></button>
+        </div>
+
+        <div class="vote-area">
+
+            <p id="selection-message">
+                Selecione uma interface para votar.
+            </p>
+
+            <button
+                id="vote-button"
+                type="button"
+                disabled
+            >
+                Votar
+            </button>
+
+        </div>
+
+        <div
+            id="result"
+            class="result hidden"
+            role="status"
+            aria-live="polite"
+        ></div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
